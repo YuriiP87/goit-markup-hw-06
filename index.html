@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -38,6 +39,12 @@
                     </li>
                 </ul>
             </nav>
+
+            <button class="burger-btn" type="button" aria-label="Open menu">
+                <svg class="burger-icon" width="24" height="24">
+                    <use href="./images/icons.svg#icon-menu"></use>
+                </svg>
+            </button>
 
             <address class="contacts" id="contacts">
                 <ul class="contacts-list">
@@ -131,7 +138,8 @@
 
                 <ul class="team-list">
                     <li class="team-item team-card">
-                        <img src="./images/img1.jpg" alt="Mark Guerrero" width="264" />
+                        <img src="./images/img1.jpg" srcset="./images/img1.jpg 1x, ./images/img1@2x.jpg 2x"
+                            sizes="264px" alt="Mark Guerrero" width="264" />
                         <div class="team-card-content">
                             <h3 class="team-member">Mark Guerrero</h3>
                             <p class="team-role">Product Designer</p>
@@ -170,7 +178,8 @@
                     </li>
 
                     <li class="team-item team-card">
-                        <img src="./images/img2.jpg" alt="Tom Ford" width="264" />
+                        <img src="./images/img2.jpg" srcset="./images/img2.jpg 1x, ./images/img2@2x.jpg 2x"
+                            sizes="264px" alt="Tom Ford" width="264" />
                         <div class="team-card-content">
                             <h3 class="team-member">Tom Ford</h3>
                             <p class="team-role">Frontend Developer</p>
@@ -209,7 +218,8 @@
                     </li>
 
                     <li class="team-item team-card">
-                        <img src="./images/img3.jpg" alt="Camila Garcia" width="264" />
+                        <img src="./images/img3.jpg" srcset="./images/img3.jpg 1x, ./images/img3@2x.jpg 2x"
+                            sizes="264px" alt="Camila Garcia" width="264" />
                         <div class="team-card-content">
                             <h3 class="team-member">Camila Garcia</h3>
                             <p class="team-role">Marketing</p>
@@ -248,7 +258,8 @@
                     </li>
 
                     <li class="team-item team-card">
-                        <img src="./images/img4.jpg" alt="Daniel Wilson" width="264" />
+                        <img src="./images/img4.jpg" srcset="./images/img4.jpg 1x, ./images/img4@2x.jpg 2x"
+                            sizes="264px" alt="Daniel Wilson" width="264" />
                         <div class="team-card-content">
                             <h3 class="team-member">Daniel Wilson</h3>
                             <p class="team-role">UI Designer</p>
@@ -297,7 +308,9 @@
                 <ul class="portfolio-list">
                     <li class="portfolio-item">
                         <div class="portfolio-thumb">
-                            <img src="./images/img5.jpg" alt="Banking App" width="360" height="300" />
+                            <img src="./images/img5.jpg" srcset="./images/img5.jpg 1x, ./images/img5@2x.jpg 2x"
+                                sizes="(min-width: 1158px) 360px, (min-width: 768px) 356px, 288px" alt="Banking App"
+                                width="360" height="300" />
                             <p class="portfolio-overlay">
                                 14 Stylish and User-Friendly App Design Concepts · Task Manager
                                 App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud
@@ -312,7 +325,9 @@
 
                     <li class="portfolio-item">
                         <div class="portfolio-thumb">
-                            <img src="./images/img6.jpg" alt="Cashless Payment" width="360" height="300" />
+                            <img src="./images/img6.jpg" srcset="./images/img6.jpg 1x, ./images/img6@2x.jpg 2x"
+                                sizes="(min-width: 1158px) 360px, (min-width: 768px) 356px, 288px"
+                                alt="Cashless Payment" width="360" height="300" />
                             <p class="portfolio-overlay">
                                 14 Stylish and User-Friendly App Design Concepts · Task Manager
                                 App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud
@@ -327,7 +342,9 @@
 
                     <li class="portfolio-item">
                         <div class="portfolio-thumb">
-                            <img src="./images/img7.jpg" alt="Meditation App" width="360" height="300" />
+                            <img src="./images/img7.jpg" srcset="./images/img7.jpg 1x, ./images/img7@2x.jpg 2x"
+                                sizes="(min-width: 1158px) 360px, (min-width: 768px) 356px, 288px" alt="Meditation App"
+                                width="360" height="300" />
                             <p class="portfolio-overlay">
                                 14 Stylish and User-Friendly App Design Concepts · Task Manager
                                 App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud
@@ -342,7 +359,9 @@
 
                     <li class="portfolio-item">
                         <div class="portfolio-thumb">
-                            <img src="./images/img8.jpg" alt="Taxi Service" width="360" height="300" />
+                            <img src="./images/img8.jpg" srcset="./images/img8.jpg 1x, ./images/img8@2x.jpg 2x"
+                                sizes="(min-width: 1158px) 360px, (min-width: 768px) 356px, 288px" alt="Taxi Service"
+                                width="360" height="300" />
                             <p class="portfolio-overlay">
                                 14 Stylish and User-Friendly App Design Concepts · Task Manager
                                 App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud
@@ -357,7 +376,9 @@
 
                     <li class="portfolio-item">
                         <div class="portfolio-thumb">
-                            <img src="./images/img9.jpg" alt="Screen Illustrations" width="360" height="300" />
+                            <img src="./images/img9.jpg" srcset="./images/img9.jpg 1x, ./images/img9@2x.jpg 2x"
+                                sizes="(min-width: 1158px) 360px, (min-width: 768px) 356px, 288px"
+                                alt="Screen Illustrations" width="360" height="300" />
                             <p class="portfolio-overlay">
                                 14 Stylish and User-Friendly App Design Concepts · Task Manager
                                 App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud
@@ -372,11 +393,13 @@
 
                     <li class="portfolio-item">
                         <div class="portfolio-thumb">
-                            <img src="./images/img10.jpg" alt="Online Courses" width="360" height="300" />
+                            <img src="./images/img10.jpg" srcset="./images/img10.jpg 1x, ./images/img10@2x.jpg 2x"
+                                sizes="(min-width: 1158px) 360px, (min-width: 768px) 356px, 288px" alt="Online Courses"
+                                width="360" height="300" />
                             <p class="portfolio-overlay">
                                 14 Stylish and User-Friendly App Design Concepts · Task Manager
-                                App · Calorie Tracker App · Exotic Fruit Ecommerce App · Cloud
-                                Storage App
+                                App · Calorie Tracker App · Calorie Tracker App · Exotic Fruit
+                                Ecommerce App · Cloud Storage App
                             </p>
                         </div>
                         <div class="portfolio-card-content">
@@ -456,6 +479,73 @@
             </div>
         </div>
     </footer>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" data-menu>
+        <div class="mobile-menu-container">
+            <button class="mobile-menu-close" type="button" aria-label="Close menu">
+                <svg class="mobile-menu-close-icon" width="8" height="8">
+                    <use href="./images/icons.svg#icon-icon-cross"></use>
+                </svg>
+            </button>
+
+            <nav class="mobile-nav">
+                <ul class="mobile-nav-list">
+                    <li class="mobile-nav-item">
+                        <a class="mobile-nav-link current" href="#studio">Studio</a>
+                    </li>
+                    <li class="mobile-nav-item">
+                        <a class="mobile-nav-link" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="mobile-nav-item">
+                        <a class="mobile-nav-link" href="#contacts">Contacts</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="mobile-contacts">
+                <ul class="mobile-contacts-list">
+                    <li class="mobile-contacts-item">
+                        <a class="mobile-contacts-link phone" href="tel:+110001111111">+11 (000) 111-11-11</a>
+                    </li>
+                    <li class="mobile-contacts-item">
+                        <a class="mobile-contacts-link" href="mailto:info@devstudio.com">info@devstudio.com</a>
+                    </li>
+                </ul>
+
+                <ul class="mobile-social-list">
+                    <li class="mobile-social-item">
+                        <a class="mobile-social-link" href="#">
+                            <svg class="mobile-social-icon" width="24" height="24">
+                                <use href="./images/icons.svg#icon-instagram"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-social-item">
+                        <a class="mobile-social-link" href="#">
+                            <svg class="mobile-social-icon" width="24" height="24">
+                                <use href="./images/icons.svg#icon-twitter"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-social-item">
+                        <a class="mobile-social-link" href="#">
+                            <svg class="mobile-social-icon" width="24" height="24">
+                                <use href="./images/icons.svg#icon-facebook"></use>
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="mobile-social-item">
+                        <a class="mobile-social-link" href="#">
+                            <svg class="mobile-social-icon" width="24" height="24">
+                                <use href="./images/icons.svg#icon-linkedin"></use>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
 
     <!-- MODAL -->
     <div class="backdrop" data-modal>
